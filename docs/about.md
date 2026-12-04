@@ -49,4 +49,5 @@ of physiology and disease.
 
 ## Contact
 
-**Email:** [schnells@umich.edu](mailto:schnells@umich.edu)
+**Email:** [schnells@umich.edu](mailto:schnells@umich.edu)  
+**Office:** [(617) 575-9256](tel:+16175759256)
