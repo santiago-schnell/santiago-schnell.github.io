@@ -121,11 +121,11 @@ J. R. Rohr, M. E. Pfrender, S. Schnell (2026). [When editors outnumber articles:
 
 S. Schnell (2026). [Academic freedom and Catholic mission: The procedural overlap zone in university governance](). *Journal of Catholic Higher Education*, in press.
 
+S. Schnell (2026). [The stairs of reconciliation: A mathematical tourist in Graz.](https://doi.org/10.1007/s00283-026-10572-9) *The Mathematical Intelligencer* **48**, 370-374.
+
 S. Gilbert, S. Schmid, S. Schnell, J. Svoboda, M. X. Yeo (2026). Brief Announcement: [Liquid democracy under vote correlation: On the fallacies of averaging and the excluded middle](https://doi.org/10.4230/LIPIcs.DISC.2026.64). In *40th International Symposium on Distributed Computing (DISC 2026)*. Leibniz International Proceedings in Informatics (LIPIcs) **397**, 64:1–64:6. Schloss Dagstuhl – Leibniz-Zentrum für Informatik.
 
 J. D. Calhoun, C. Wang, C. G. Biar, J. R. Gunti, J. S. Lee, A. M. Geller, J. H. Hong, S. Schnell, L. T. Dang, Y. Wang, J. M. Parent, L. L. Isom, M. D. Uhler, H. C. Mefford, M. E. Ross, V. Aguiar-Pulido, G. L. Carvill (2026). [Gene-specific machine learning model EpiPred identifies likely pathogenic variants in the epilepsy-related gene STXBP1](https://doi.org/10.1172/JCI207160). *Journal of Clinical Investigation* **136**, e207160.
-
-S. Schnell (2026). [The stairs of reconciliation: A mathematical tourist in Graz.](https://doi.org/10.1007/s00283-026-10572-9) *The Mathematical Intelligencer*, DOI: 10.1007/s00283-026-10572-9.
 
 S. Schnell (2026). [From signals to measurands: A measurement-science roadmap for reproducible analytical biochemistry.](https://doi.org/10.1021/acsmeasuresciau.6c00198) *ACS Measurement Science Au* **6**, 1365–1374. (perspective) [code](https://github.com/santiago-schnell/signals-to-measurands)
 
