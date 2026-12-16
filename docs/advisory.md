@@ -11,7 +11,7 @@ description: >-
     *I advise law firms, life-science companies and academic leaders on questions where quantitative rigor matters.*
 
 My work draws on more than 25 years of research in enzyme kinetics, analytical measurement and mathematical
-modeling, and on a decade leading research universities.
+modeling, and on over decade leading research universities.
 
 <div class="card-grid" markdown="0">
 
