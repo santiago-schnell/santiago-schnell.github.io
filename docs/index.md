@@ -12,16 +12,16 @@ hide:
     <p class="hero__lede">Accurate measurement and sound mathematical modeling are how we decipher
     the complexity of living systems.</p>
     <p class="hero__meta">Santiago Schnell is a mathematical biologist and Adjunct Professor at the
-    [University of Michigan Medical School](https://medschool.umich.edu/) and the 
-    [University of Notre Dame](https://www.nd.edu/). His research develops methods and models
+    <a href="https://medschool.umich.edu/">University of Michigan Medical School</a> and the 
+    <a href="https://www.nd.edu/">University of Notre Dame</a>. His research develops methods and models
     for rigorous, reproducible, and robust measurement in the biomedical sciences, working in partnership
     with experimental groups around the world.</p>
-    <p class="hero__meta">He also [advises](/advisory) law firms, life-science companies and academic leaders.</p>
+    <p class="hero__meta">He also <a href="advisory/">advises</a> law firms, life-science companies and academic leaders.</p>
     <p class="hero__links">
       <a class="primary" href="about/">About Santiago</a>
       <a href="publications/">Publications</a>
       <a href="assets/files/schnell-cv.pdf">Curriculum vitae</a>
-      <a href="advisory/">Consulting</a>
+      <a class="primary" href="advisory/">Consulting</a>
     </p>
   </div>
   <figure class="hero__portrait">
