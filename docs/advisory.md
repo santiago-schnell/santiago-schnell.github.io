@@ -77,11 +77,12 @@ matters and for industry clients, and I have given deposition testimony as a ret
   section, and Editor-in-Chief of *Mathematical Biosciences*.
 - Before my doctorate I worked in research and development at Procter & Gamble, where I served on the
   company's Global Method Validation Team.
-- I have published more than 120 peer-reviewed research articles and am a Fellow of the Royal Society of
-  Chemistry and of the American Association for the Advancement of Science.
+- I have published more than 120 peer-reviewed research articles and am a Member of the American Academy
+  of Sciences and Letters, a Fellow of the Royal Society of Chemistry and of the American Association for
+  the Advancement of Science.
 
 <p class="hero__links">
-      <a href="assets/files/schnell-cv-expert.pdf">Expert CV</a>
+      <a href="assets/files/schnell-cv-expert.pdf"><b>Expert CV</b></a>
 </p>
 
 ---
@@ -109,6 +110,6 @@ University of Michigan, and on my research on the [performance of research unive
 
 ## Contact
 
-For inquiries, write to [santiago.schnell@gmail.com](mailto:santiago.schnell@gmail.com). I check for
+For inquiries, write to [email](mailto:santiago.schnell@gmail.com). I check for
 conflicts of interest before discussing the details of any matter, so please do not send confidential
 information in a first message.
