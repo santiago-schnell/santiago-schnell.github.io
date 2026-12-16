@@ -103,7 +103,7 @@ College of Science at the University of Notre Dame, and Chair of Molecular & Int
 University of Michigan, and on my research on the [performance of research universities](research.md#universities).
 
 <p class="hero__links">
-      <a href="assets/files/schnell-cv-leadership.pdf">Academic Leadership CV</a>
+      <a href="assets/files/schnell-cv-leadership.pdf"><b>Academic Leadership CV</b></a>
 </p>
 
 ---
