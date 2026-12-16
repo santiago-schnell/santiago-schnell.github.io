@@ -110,6 +110,6 @@ University of Michigan, and on my research on the [performance of research unive
 
 ## Contact
 
-For inquiries, write to [email](mailto:santiago.schnell@gmail.com). I check for
+For inquiries, please use this [email](mailto:santiago.schnell@gmail.com) link. I check for
 conflicts of interest before discussing the details of any matter, so please do not send confidential
 information in a first message.
