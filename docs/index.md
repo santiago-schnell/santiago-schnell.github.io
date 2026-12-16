@@ -20,7 +20,7 @@ hide:
       <a class="primary" href="about/">About Santiago</a>
       <a href="publications/">Publications</a>
       <a href="assets/files/schnell-cv.pdf">Curriculum vitae</a>
-      <a href="advisory/">Expert &amp; Advisory Services</a>
+      <a href="advisory/">Consulting</a>
     </p>
   </div>
   <figure class="hero__portrait">
