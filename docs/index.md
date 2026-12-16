@@ -15,12 +15,12 @@ hide:
     University of Michigan and the University of Notre Dame. His research develops methods and models
     for rigorous, reproducible, and robust measurement in the biomedical sciences, working in partnership
     with experimental groups around the world.</p>
-    <p class="hero__meta">He also advises law firms, life-science companies and academic leaders.
-    <a href="advisory/">See Expert &amp; Advisory Services&nbsp;→</a></p>
+    <p class="hero__meta">He also advises law firms, life-science companies and academic leaders.</p>
     <p class="hero__links">
       <a class="primary" href="about/">About Santiago</a>
       <a href="publications/">Publications</a>
       <a href="assets/files/schnell-cv.pdf">Curriculum vitae</a>
+      <a href="advisory/">Expert &amp; Advisory Services</a>
     </p>
   </div>
   <figure class="hero__portrait">
