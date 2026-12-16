@@ -33,7 +33,7 @@
 
 * S. Schnell (2026). [Reaction acceleration: Reviving the second derivative in chemical kinetics](https://doi.org/10.1002/syst.70047). *ChemSystemsChem* **8**, e70047. [code](https://github.com/santiago-schnell/reaction-acceleration)
 
-* J. Eilertsen, S. Schnell, S. Walcher (2026). [Ehrlich occupancy time: Beyond $k_{\rm off}$ to a complete residence time framework](https://doi.org/10.1007/s10928-026-10049-4). *Journal of Pharmacokinetics and Pharmacodynamics* **53**, art. 46. [code](https://github.com/santiago-schnell/ehrlich-occupancy-time)
+* J. Eilertsen, S. Schnell, S. Walcher (2026). [Ehrlich occupancy time: Beyond $k_{\rm off}$ to a complete residence time framework](https://doi.org/10.1007/s10928-026-10049-4). *Journal of Pharmacokinetics and Pharmacodynamics* **53**, art. 43. [code](https://github.com/santiago-schnell/ehrlich-occupancy-time)
 
 * S. Pal, A. Mallela, L. Pracher, C. Wei, F. Fu, S. Schnell, M. A. Nowak (2026). [Large language models instantiate evolutionarily robust strategies of cooperation](https://doi.org/10.1093/pnasnexus/pgag210). *PNAS Nexus* **5**, pgag210. [data](https://doi.org/10.5281/zenodo.18148156) [code](https://github.com/Saptarshi07/LLM-strategy)
 
@@ -64,7 +64,7 @@
 
 * J. Eilertsen, S. Schnell, S. Walcher (2024). [The unreasonable effectiveness of the total quasi-steady state approximation, and its limitations](https://doi.org/10.1016/j.jtbi.2024.111770). *Journal of Theoretical Biology* **583**, 111770.
 
-* J. Eilertsen, S. Schnell, S. Walcher (2024). [Rigorous estimates for the quasi-steady state approximation of the Michaelis-Menten reaction mechanism at low enzyme concentrations](https://doi.org/10.1016/j.nonrwa.2024.104088). *Nonlinear Analysis: Real World Applications* **120**, e2219683120.
+* J. Eilertsen, S. Schnell, S. Walcher (2024). [Rigorous estimates for the quasi-steady state approximation of the Michaelis-Menten reaction mechanism at low enzyme concentrations](https://doi.org/10.1016/j.nonrwa.2024.104088). *Nonlinear Analysis: Real World Applications* **120**, 104088.
 
 ## 2023
 

@@ -4,6 +4,7 @@ site_author: Santiago Schnell
 site_description: >-
   Santiago Schnell is a mathematical biologist working on enzyme kinetics, protein aggregation and
   measurement science, and Adjunct Professor at the University of Michigan and the University of Notre Dame.
+  He also advises law firms, life-science companies and academic leaders.
 copyright: © 2026 Santiago Schnell
 
 theme:
@@ -81,6 +82,7 @@ nav:
   - Publications:
       - Publications: publications/index.md
       - Covers: publications/covers.md
+  - Expert & Advisory: advisory.md
 
 markdown_extensions:
   - toc:

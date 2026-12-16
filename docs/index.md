@@ -15,6 +15,8 @@ hide:
     University of Michigan and the University of Notre Dame. His research develops methods and models
     for rigorous, reproducible, and robust measurement in the biomedical sciences, working in partnership
     with experimental groups around the world.</p>
+    <p class="hero__meta">He also advises law firms, life-science companies and academic leaders.
+    <a href="advisory/">See Expert &amp; Advisory Services&nbsp;→</a></p>
     <p class="hero__links">
       <a class="primary" href="about/">About Santiago</a>
       <a href="publications/">Publications</a>
@@ -117,9 +119,9 @@ hide:
 ---
 ## Latest Publications
 
-J. R. Rohr, M. E. Pfrender, S. Schnell (2026). [When editors outnumber articles: Editorial board scaling in special issue and author pays publishing](). *Quantitative Science Studies*, in press.
+J. R. Rohr, M. E. Pfrender, S. Schnell (2026). When editors outnumber articles: Editorial board scaling in special issue and author pays publishing.. *Quantitative Science Studies*, in press.
 
-S. Schnell (2026). [Academic freedom and Catholic mission: The procedural overlap zone in university governance](). *Journal of Catholic Higher Education*, in press.
+S. Schnell (2026). Academic freedom and Catholic mission: The procedural overlap zone in university governance.. *Journal of Catholic Higher Education*, in press.
 
 S. Schnell (2026). [The stairs of reconciliation: A mathematical tourist in Graz.](https://doi.org/10.1007/s00283-026-10572-9) *The Mathematical Intelligencer* **48**, 370-374.
 
@@ -133,7 +135,7 @@ I. V. Gimón, C. Sandefur, S. Schnell (2026). [Reproducible agent-based simulati
 
 S. Schnell (2026). [Reaction acceleration: Reviving the second derivative in chemical kinetics](https://doi.org/10.1002/syst.70047). *ChemSystemsChem* **8**, e70047. [code](https://github.com/santiago-schnell/reaction-acceleration)
 
-J. Eilertsen, S. Schnell, S. Walcher (2026). [Ehrlich occupancy time: Beyond $k_{\rm off}$ to a complete residence time framework](https://doi.org/10.1007/s10928-026-10049-4). *Journal of Pharmacokinetics and Pharmacodynamics* **53**, art. 46. [code](https://github.com/santiago-schnell/ehrlich-occupancy-time)
+J. Eilertsen, S. Schnell, S. Walcher (2026). [Ehrlich occupancy time: Beyond $k_{\rm off}$ to a complete residence time framework](https://doi.org/10.1007/s10928-026-10049-4). *Journal of Pharmacokinetics and Pharmacodynamics* **53**, art. 43. [code](https://github.com/santiago-schnell/ehrlich-occupancy-time)
 
 S. Pal, A. Mallela, L. Pracher, C. Wei, F. Fu, S. Schnell, M. A. Nowak (2026). [Large language models instantiate evolutionarily robust strategies of cooperation](https://doi.org/10.1093/pnasnexus/pgag210). *PNAS Nexus* **5**, pgag210. [data](https://doi.org/10.5281/zenodo.18148156) [code](https://github.com/Saptarshi07/LLM-strategy)
 
@@ -159,7 +161,7 @@ M. S. DeNies, Allen P. Liu, S. Schnell (2024). [Seeing beyond the blot: A critic
 
 J. Eilertsen, S. Schnell, S. Walcher (2024). [The unreasonable effectiveness of the total quasi-steady state approximation, and its limitations](https://doi.org/10.1016/j.jtbi.2024.111770). *Journal of Theoretical Biology* **583**, 111770.
 
-J. Eilertsen, S. Schnell, S. Walcher (2024). [Rigorous estimates for the quasi-steady state approximation of the Michaelis-Menten reaction mechanism at low enzyme concentrations](https://doi.org/10.1016/j.nonrwa.2024.104088). *Nonlinear Analysis: Real World Applications* **120**, e2219683120.
+J. Eilertsen, S. Schnell, S. Walcher (2024). [Rigorous estimates for the quasi-steady state approximation of the Michaelis-Menten reaction mechanism at low enzyme concentrations](https://doi.org/10.1016/j.nonrwa.2024.104088). *Nonlinear Analysis: Real World Applications* **120**, 104088.
 
 K. Ikami, S. Shoffner-Beck, M. Tyczynska Weh, S. Schnell, S. Yoshida, E. A. Diaz Miranda, S. Ko, L. Lei (2023). [Branched germline cysts and female-specific cyst fragmentation facilitate oocyte determination in mice](https://doi.org/10.1073/pnas.2219683120). *Proceedings of the National Academy of Sciences of the United States of America* **120**, e2219683120.
 

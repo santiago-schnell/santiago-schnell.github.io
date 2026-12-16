@@ -32,8 +32,10 @@ the William K. Warren Foundation Dean of the College of Science and Professor of
 Applied & Computational Mathematics & Statistics; and Dartmouth College, where he served as Provost and 
 Professor of Mathematics.
 
-He is currently on sabbatical and is Adjunct Professor of Molecular & Integrative Physiology at the 
-University of Michigan and Adjunct Professor of Biological Sciences at the University of Notre Dame.
+He is Adjunct Professor of Molecular & Integrative Physiology at the University of Michigan and Adjunct 
+Professor of Biological Sciences at the University of Notre Dame. In 2027–28 he will be an Academic Visitor at 
+the Wolfson Centre for Mathematical Biology, Mathematical Institute, University of Oxford. He also advises law 
+firms, life-science companies and academic leaders; see [Expert & Advisory Services](advisory.md).
 
 Dr. Schnell has received numerous honors for his research, including election to the American 
 Academy of Sciences and Letters and the Arthur Winfree Prize. He is a Fellow of several learned 
@@ -50,4 +52,5 @@ of physiology and disease.
 ## Contact
 
 **Email:** [schnells@umich.edu](mailto:schnells@umich.edu)  
-**Office:** [(617) 575-9256](tel:+16175759256)
+**Office:** [(617) 575-9256](tel:+16175759256)  
+**Expert and advisory inquiries:** see [Expert & Advisory Services](advisory.md#contact)

@@ -13,7 +13,7 @@ Source for [santiago-schnell.github.io](https://santiago-schnell.github.io/), bu
    <https://santiago-schnell.github.io> within about two minutes. Press **Ctrl+F5** if your browser
    still shows the old page.
 
-To replace a PDF (CV, short biography), copy the new file into `docs/assets/files/` under the
+To replace a PDF (CV, expert CV `schnell-cv-expert.pdf`, short biography), copy the new file into `docs/assets/files/` under the
 **same file name**, so the existing links keep working, then commit and push.
 
 ## First-time setup (Windows and GitHub Desktop)
@@ -122,10 +122,11 @@ mkdocs.yml                      site settings, navigation, footer content (tagli
 docs/
   index.md                      home page (hero, projects, team, covers, latest publications)
   about.md                      biography and contact
+  advisory.md                   Expert & Advisory Services (scientific expert work, higher education advisory)
   research.md                   research program
   team/index.md, team/joining.md
   publications/index.md, publications/covers.md
-  assets/files/                 CV, short biography, mathematical genealogy (PDF)
+  assets/files/                 CV, expert CV, short biography, mathematical genealogy (PDF)
   assets/images/brand/          logo, favicon, touch icon
   assets/fonts/                 Newsreader and Inter (SIL Open Font License; see OFL.txt in each folder)
   stylesheets/extra.css         the theme
