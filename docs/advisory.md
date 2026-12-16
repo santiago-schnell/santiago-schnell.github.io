@@ -80,7 +80,9 @@ matters and for industry clients, and I have given deposition testimony as a ret
 - I have published more than 120 peer-reviewed research articles and am a Fellow of the Royal Society of
   Chemistry and of the American Association for the Advancement of Science.
 
-[Expert CV (PDF)](assets/files/schnell-cv-expert.pdf){ .md-button .md-button--primary }
+<p class="hero__links">
+      <a href="assets/files/schnell-cv-expert.pdf">Expert CV</a>
+</p>
 
 ---
 
@@ -99,7 +101,9 @@ This work draws on my experience as Provost of Dartmouth College, William K. War
 College of Science at the University of Notre Dame, and Chair of Molecular & Integrative Physiology at the
 University of Michigan, and on my research on the [performance of research universities](research.md#universities).
 
-[Curriculum vitae (PDF)](assets/files/schnell-cv.pdf){ .md-button }
+<p class="hero__links">
+      <a href="assets/files/schnell-cv-leadership.pdf">Academic Leadership CV</a>
+</p>
 
 ---
 
