@@ -82,7 +82,7 @@ matters and for industry clients, and I have given deposition testimony as a ret
   the Advancement of Science.
 
 <p class="hero__links">
-      <a href="assets/files/schnell-cv-expert.pdf"><b>Expert CV</b></a>
+      <a class="primary" href="assets/files/schnell-cv-expert.pdf"><b>Expert CV</b></a>
 </p>
 
 ---
@@ -103,7 +103,7 @@ College of Science at the University of Notre Dame, and Chair of Molecular & Int
 University of Michigan, and on my research on the [performance of research universities](research.md#universities).
 
 <p class="hero__links">
-      <a href="assets/files/schnell-cv-leadership.pdf"><b>Academic Leadership CV</b></a>
+      <a class="primary" href="assets/files/schnell-cv-leadership.pdf"><b>Academic Leadership CV</b></a>
 </p>
 
 ---
