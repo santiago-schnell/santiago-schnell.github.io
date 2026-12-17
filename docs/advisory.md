@@ -85,8 +85,6 @@ matters and for industry clients, and I have given deposition testimony as a ret
       <a class="primary" href="../assets/files/schnell-cv-expert.pdf"><b>Expert CV</b></a>
 </p>
 
-[Expert CV (PDF)](assets/files/schnell-cv-expert.pdf){ .md-button .md-button--primary }
-
 ---
 
 ## Higher education advisory { #higher-education }
